@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20128: Radiation and Health Policy, ALARA Dose Reduction, Precautionary Principle, and Attenuation Ratios",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20128: Radiation and Health Policy (Leszczynski, Front. Public Health 2014)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "radiation-health",
+    "public-health-policy",
+    "precautionary-principle",
+    "hlth-20128"
+  ]
+}
