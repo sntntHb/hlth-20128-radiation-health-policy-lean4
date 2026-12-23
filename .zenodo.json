@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20128: Radiation and Health Policy, ALARA Dose Reduction, Precautionary Principle, and Attenuation Ratios",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20128: Radiation and Health Policy (Leszczynski, Front. Public Health 2014)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20128: Radiation and Health Policy, ALARA Dose Reduction, Precautionary Principle, and Attenuation Ratios",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20128</strong> (Dariusz Leszczynski, <em>The Grand Challenge: Use of a New Approach in Developing Policies in the Area of Radiation and Health</em>, <em>Frontiers in Public Health</em>, 2014, DOI: 10.3389/fpubh.2014.00050), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Radiation and Health Policy, ALARA Dose Reduction, Precautionary Principle, and Attenuation Ratios</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>alara_dose_reduction_excess_risk</code> (alara dose reduction excess risk) establishes <code>(R0 + k · D1) − (R0 + k · D2) = k · (D1 − D2) ∧ R0 + k · D2 &lt; R0 + k · D1</code>; (2) <code>precautionary_principle_expected_harm_threshold</code> characterizes the net-benefit threshold <code>0 &lt; p·H − cReg ↔ cReg &lt; p·H</code>; (3) <code>exposure_distance_attenuation_ratio</code> (exposure distance attenuation ratio) establishes <code>P / x1 − P / x2 = (P · (x2 − x1)) / (x1 · x2) ∧ P / x2 &lt; P / x1</code>; (4) <code>population_collective_dose_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · d1 i) &lt; finSum (fun i =&gt; N i · d0 i)</code>). A concrete exact-rational witness <code>radiation_health_policy_witness</code> over <code>RatQ</code> verifies <code>P = 100, x1 = 1, x2 = 4</code> satisfying <code>P / x1 − P / x2 = 75 ∧ 0 &lt; 1/100·50000 − 100</code>.</p><p>All proofs are machine-checked in <code>RadiationHealthPolicyResolution.lean</code> (1,167 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20128-radiation-health-policy-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "public-health-policy",
     "precautionary-principle",
     "hlth-20128"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.3389/fpubh.2014.00050",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
